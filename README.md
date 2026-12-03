@@ -5,12 +5,12 @@ Sistema web simples para cadastro e agendamento de eventos, desenvolvido como tr
 O sistema permite criar uma conta, entrar, cadastrar eventos, consultar os detalhes, agendar e cancelar a participação.
 
 ## Integrantes
-- Thiago Fernandes de Moraes
-- Myrella Meireles Pereira Santos
-- Júlia Marques Boaventura
-- João Paulo Queiroz Nunes
-- Gabriel Menezes
-- Meishan Huang
+- Thiago Fernandes de Moraes - 8774
+- Myrella Meireles Pereira Santos - 9080
+- Júlia Marques Boaventura - 8105
+- João Paulo Queiroz Nunes - 8775
+- Gabriel Menezes - 8763 
+- Meishan Huang - 8761
 
 ## Tecnologias utilizadas
 - HTML5
